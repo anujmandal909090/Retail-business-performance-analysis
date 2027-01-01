@@ -68,7 +68,7 @@ The focus is not just on visualizing data but also on understanding the reasons 
 
 - `retail.ipynb` – Complete Python analysis and visualizations.
 - `retail.csv` – Dataset used for the analysis.
-- Retail Performance Analysis Report.docx - Doc file for presentation.
+- `Retail Performance Analysis Report.docx` – Detailed business analysis report covering the four business problems, findings and recommendations.
 
 ## 👨‍💻 Author
 
